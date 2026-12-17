@@ -21,7 +21,7 @@ Hi, I'm **RAKTA**, a web developer who loves crafting interfaces that feel good 
 
 I care about the details: thoughtful layouts, smooth interactions, and code that's easy to read and maintain. Right now I'm sharpening my skills in modern frontend, API design, and full-stack architecture.
 
-> *"Tulis motto atau quote favoritmu di sini."*
+> *"Kalau kamu capek, Sama."*
 
 <br/>
 
@@ -67,8 +67,8 @@ From idea to deployment, building things that people actually enjoy using.
 | Project | Description | Stack |
 | :-- | :-- | :-- |
 | [**Kamar 3D**](https://github.com/raktamosa/his-space) | Website interaktif yang menampilkan rumah dan kamar dalam 3D, bisa dijelajahi langsung di browser. | `HTML` `CSS` `JavaScript` `Three.js` |
-| [**Jelajah Bandung 2D**](https://github.com/raktamosa/salva-hamzah) | Web 2D interaktif untuk berkeliling kota Bandung dan mengenal tempat-tempatnya. | `HTML` `CSS` `JavaScript` |
-| [**Web Universe**](https://github.com/raktamosa/NAMA-REPO) | Website interaktif bertema alam semesta untuk dijelajahi langsung di browser. | `HTML` `CSS` `JavaScript` | `HTML` `CSS` `JavaScript` |
+| [**Jelajah Bandung 2D**](https://github.com/raktamosa/keliling-bandung) | Web 2D interaktif untuk berkeliling kota Bandung dan mengenal tempat-tempatnya. | `HTML` `CSS` `JavaScript` |
+| [**Web Universe**](https://github.com/raktamosa/our-universe) | Website interaktif bertema alam semesta untuk dijelajahi langsung di browser. | `HTML` `CSS` `JavaScript` | `HTML` `CSS` `JavaScript` |
 
 <br/>
 
@@ -87,7 +87,7 @@ From idea to deployment, building things that people actually enjoy using.
 
 <div align="center">
 
-<a href="https://discord.com/users/RAKTAMOSA"><img src="https://img.shields.io/badge/Discord-USERNAME_DISCORD-12263f?style=for-the-badge&logo=discord&logoColor=7dd3fc" alt="Discord" /></a>
+<a href="https://discord.com/users/354575439945007105"><img src="https://img.shields.io/badge/Discord-RAKTAMOSA-12263f?style=for-the-badge&logo=discord&logoColor=7dd3fc" alt="Discord" /></a>
 
 </div>
 
