@@ -21,7 +21,7 @@ Hi, I'm **RAKTA**, a web developer who loves crafting interfaces that feel good 
 
 I care about the details: thoughtful layouts, smooth interactions, and code that's easy to read and maintain. Right now I'm sharpening my skills in modern frontend, API design, and full-stack architecture.
 
-> *"Kalau kamu capek, Sama."*
+> *"Jika kau letih dan merasa ingin menyerah, sama."*
 
 <br/>
 
