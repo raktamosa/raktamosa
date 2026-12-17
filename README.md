@@ -56,7 +56,7 @@ From idea to deployment, building things that people actually enjoy using.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,php,laravel,nodejs,mysql,git,github,figma,vscode&theme=dark&perline=7" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=html,css,js,git,github,figma,vscode&theme=dark&perline=7" alt="tech stack" />
 
 </div>
 
@@ -71,15 +71,6 @@ From idea to deployment, building things that people actually enjoy using.
 | [**Web Universe**](https://github.com/raktamosa/our-universe) | Website interaktif bertema alam semesta untuk dijelajahi langsung di browser. | `HTML` `CSS` `JavaScript` | `HTML` `CSS` `JavaScript` |
 
 <br/>
-
-## ✦ GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=raktamosa&show_icons=true&theme=transparent&hide_border=true&title_color=7dd3fc&icon_color=7dd3fc&text_color=cbd5e1" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raktamosa&layout=compact&theme=transparent&hide_border=true&title_color=7dd3fc&text_color=cbd5e1" alt="top languages" />
-
-</div>
 
 <br/>
 
