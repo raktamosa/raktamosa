@@ -66,8 +66,8 @@ From idea to deployment, building things that people actually enjoy using.
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| [**Kamar 3D**](https://github.com/raktamosa/NAMA-REPO) | Website interaktif yang menampilkan rumah dan kamar dalam 3D, bisa dijelajahi langsung di browser. | `HTML` `CSS` `JavaScript` `Three.js` |
-| [**Jelajah Bandung 2D**](https://github.com/raktamosa/NAMA-REPO) | Web 2D interaktif untuk berkeliling kota Bandung dan mengenal tempat-tempatnya. | `HTML` `CSS` `JavaScript` |
+| [**Kamar 3D**](https://github.com/raktamosa/his-space) | Website interaktif yang menampilkan rumah dan kamar dalam 3D, bisa dijelajahi langsung di browser. | `HTML` `CSS` `JavaScript` `Three.js` |
+| [**Jelajah Bandung 2D**](https://github.com/raktamosa/salva-hamzah) | Web 2D interaktif untuk berkeliling kota Bandung dan mengenal tempat-tempatnya. | `HTML` `CSS` `JavaScript` |
 | [**Christmas Web**](https://github.com/raktamosa/NAMA-REPO) | Halaman bertema Natal dengan tampilan meriah dan animasi interaktif. | `HTML` `CSS` `JavaScript` |
 
 <br/>
